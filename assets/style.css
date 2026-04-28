@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    background-color: #262626;
+    font-family: Segoe UI;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.panel {
+    width: 320px;
+    padding: 20px;
+    background-color: #262626;
+    color: rgb(150, 150, 150);
+}
+
+.rc-slider-track {
+    background-color: #4981F2;
+}
+
+.rc-slider-handle {
+    border: 3px solid #91D7F2;
+    background-color: #578BF2;
+}
+
+.rc-slider-rail {
+    background-color: #444;
+}
+
+.coords {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #1f1f1f;
+    border-radius: 10px;
+    color: #91D7F2;
+}
+
+.alerta {
+    margin-top: 10px;
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+.grafica {
+    flex: 1;
+}
